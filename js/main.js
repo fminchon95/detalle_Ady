@@ -22,17 +22,19 @@ var doc=document,flower=doc.querySelector('.flower'),petalPartMarkup='<div class
   
   // Followers - Cambiar mensajes
   const messages = [
-    'Toma esta flor Ady',
+  'Toma esta flor, Ady',
   'porque eres un encanto',
   'con tu sonrisa iluminas',
-  'y tu alegría es', 
-  'tu encanto',
+  'y alegras cada tanto',
   'Inteligente y hermosa',
-  'divertida y especial',
-  'eres de esas personas',
-  'que no se encuentran',
-   'igual'
-  ];
+  'con una luz especial',
+  'divertida y maravillosa',
+  'con una esencia sin igual',
+  'Tienes una linda energía',
+  'que contagia de alegría',
+  'eres el paquete completo',
+  '¡y eso lo digo con respeto!'
+];
   
   var wrapper = document.querySelector('.wrapper');
   var msg = document.querySelector('.flower-message');
